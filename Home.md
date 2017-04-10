@@ -1,1 +1,4 @@
-Welcome to the hackerRank wiki!
+=== Hacker Rank Challenges ===
+
+- Week Code 31
+   + Beautiful Word
